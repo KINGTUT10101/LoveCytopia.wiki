@@ -15,7 +15,7 @@ Tiles include everything that can be built onto the map, like buildings, terrain
 | h | The height of the tile. | Yes | Int |   |
 | rotation | The number of rotation frames. Possible values include 0, 2, and 4. | No | Int | 0 |
 | cost | The price of building the tile. | No | Int | 0 |
-| frames | An array of image objects (see below). | Yes | Array |   |
+| frames | An array of frame objects (see below). | No | Array | Blank array |
 | slopeFrames | An array of image objects that are used when the tile is built onto slopes. Only works for terrain and liquid tiles. | No | Array | Blank array |
 | foundation | If true, the building will create foundations underneath itself if it is built on a slope. | No | Bool | True |
 | validTerrain | An object containing a list of terrain tile IDs and/or tile types, which dictates what terrain this tile can be built on (see below). | No | Object | Object containing “type\_land: true” |
@@ -23,5 +23,28 @@ Tiles include everything that can be built onto the map, like buildings, terrain
 | style | The region that the building was inspired by (see below for possible values). | No | String | “all” |
 | density | The population density of a building. Possible values are 1, 2, and 3, with 1 being the least dense. Only applies to RCI buildings that can appear in zones. | No | Int | 1 |
 | effects | An object containing effect IDs and their corresponding values. The value is the power of the influence (ie: its radius). | No | Object | Blank object |
+| roles | An object containing role IDs and their corresponding values. The value is the tile's maximum capacity for that role. | No | Object | Blank object |
 | menu | An object that will define how the tile appears in menus (see below). | No | Object | (See below) |
 | load | If false, the game will not load this tile. | No | Bool | True |
+
+#### Frame Objects
+
+Frame objects are used to define the graphics for tiles. If no frame objects are defined, the tile will be invisible. The game allows you to chain together multiple images for a single tile, which makes it easy to reuse images without duplicating them. If needed, the frame objects also allow minor adjustments and offsets, which are shown below. However, you usually only need to provide a filename since the game often makes most of the other calculations automatically.
+
+| Property | Description | Required | DataType | Default |
+| --- | --- | --- | --- | --- |
+| file | A path to the image file. It should be a PNG file, or else it may not work properly. | Yes | String |   |
+| offsetX | The number of horizontal pixels to offset the image by in rendering. | No | Int | 0 |
+| offsetY | The number of vertical pixels to offset the image by in rendering. | No | Int | 0 |
+| w | The width of the image. | No | Int | image width |
+| h | The height of the image. | No | Int | image height |
+
+#### Menu Object
+
+The menu object will define how the tile appears in the build menu. If it is undefined, the game will place the tile into a hidden category that can only be accessed in debug mode.
+
+| Property | Description | Required | DataType | Default |
+| --- | --- | --- | --- | --- |
+| category | The ID of the category the tile should be placed within. | Yes | String |   |
+| displayFrame | An image object that will be used as an icon for the tile instead of its regular frames. | No | Object | Blank object |
+| position | The position that the tile will be inserted into within the menu. If this is not defined, the tile will be inserted at the end of the category. | No | Int | Infinity |
