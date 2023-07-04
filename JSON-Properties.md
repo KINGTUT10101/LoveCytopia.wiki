@@ -18,7 +18,7 @@ Tiles include everything that can be built onto the map, like buildings, terrain
 | frames | An array of frame objects (see below). | No | Array | Blank array |
 | slopeFrames | An array of image objects that are used when the tile is built onto slopes. Only works for terrain and liquid tiles. | No | Array | Blank array |
 | foundation | If true, the building will create foundations underneath itself if it is built on a slope. | No | Bool | True |
-| validTerrain | An object containing a list of terrain tile IDs and/or tile types, which dictates what terrain this tile can be built on (see below). | No | Object | Object containing “type\_land: true” |
+| validTerrain | An object containing a list of terrain tile IDs and/or tile types, which dictates what terrain this tile can be built on (see below). | No | Object | Object containing “type\_"land": true” |
 | tags | An array containing a list of tags that describe the tile. These tags will be used within the in-game searchbar. | No | Array | Blank array |
 | style | The region that the building was inspired by (see below for possible values). | No | String | “all” |
 | density | The population density of a building. Possible values are 1, 2, and 3, with 1 being the least dense. Only applies to RCI buildings that can appear in zones. | No | Int | 1 |
