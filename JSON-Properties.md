@@ -7,6 +7,7 @@ Tiles include everything that can be built onto the map, like buildings, terrain
 | Property | Description | Required | DataType | Default |
 | --- | --- | --- | --- | --- |
 | id | A unique identifier for the tile. | Yes | String |   |
+| contentType | The type of content this object is defining. Tiles should always set this to "tile". | Yes | String |   |
 | type | The tile's type. This will determine its in-game behavior. | Yes | String |   |
 | name | The name of the tile. | No | String | filename |
 | desc | A description of the tile. | No | String | filename |
