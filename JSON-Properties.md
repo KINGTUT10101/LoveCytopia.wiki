@@ -13,8 +13,7 @@ Tiles include everything that can be built onto the map, like buildings, terrain
 | author | The person or group that made this tile. | No | String | “Unknown” |
 | w | The width of the tile. | Yes | Int |   |
 | h | The height of the tile. | Yes | Int |   |
-| rotation | The number of rotation frames.  
-Possible values include 0, 2, and 4. | No | Int | 0 |
+| rotation | The number of rotation frames. Possible values include 0, 2, and 4. | No | Int | 0 |
 | cost | The price of building the tile. | No | Int | 0 |
 | frames | An array of image objects (see below). | Yes | Array |   |
 | slopeFrames | An array of image objects that are used when the tile is built onto slopes. Only works for terrain and liquid tiles. | No | Array | Blank array |
