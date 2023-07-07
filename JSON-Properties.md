@@ -1,6 +1,6 @@
 This page contains a list of all JSON attributes for each content type. However, keep in mind that some attributes may be ignored depending on certain factors (eg: the type of a tile).
 
-# Tiles
+## Tiles
 
 Tiles include everything that can be built onto the map, like buildings, terrain, trees, roads, etc. These defaults are only 100% accurate for the generic “tile" type. Other types may use different default values (eg: “liquid” types will change the default values inside the “placedOn” object).
 
@@ -28,7 +28,7 @@ Tiles include everything that can be built onto the map, like buildings, terrain
 | menu | An object that will define how the tile appears in menus (see below). | No | Object | (See below) |
 | load | If false, the game will not load this tile. | No | Bool | True |
 
-## Frame Objects
+### Frame Objects
 
 Frame objects are used to define the graphics for tiles. If no frame objects are defined, the tile will be invisible. The game allows you to chain together multiple images for a single tile, which makes it easy to reuse images without duplicating them. If needed, the frame objects also allow minor adjustments and offsets, which are shown below. However, you usually only need to provide a filename since the game often makes most of the other calculations automatically.
 
@@ -40,7 +40,7 @@ Frame objects are used to define the graphics for tiles. If no frame objects are
 | w | The width of the image. | No | Int | image width |
 | h | The height of the image. | No | Int | image height |
 
-## Menu Object
+### Menu Object
 
 The menu object will define how the tile appears in the build menu. If it is undefined, the game will place the tile into a hidden category that can only be accessed in debug mode.
 
