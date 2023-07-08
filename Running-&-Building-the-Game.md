@@ -4,11 +4,11 @@ Love, Cytopia is built upon the [LOVE2D framework](https://love2d.org/) version 
 
 Love, Cytopia only requires two things to run: LOVE2D v11.4 and itself! It does not require contributors to download extra libraries or modules, since they are already packaged with the game.
 
-#### Releases Section
+### Releases Section
 
 The simplest way to run the game is to download the game from the [releases section](https://github.com/KINGTUT10101/LoveCytopia/releases).
 
-#### Dragging the ZIP
+### Dragging the ZIP
 
 If you'd like to “build” the game yourself, start by downloading the ZIP file from the main GitHub page:  
  
@@ -23,7 +23,7 @@ Now navigate to the inside of the LoveCytopia-master folder. You should see anot
 
 ![image](https://github.com/KINGTUT10101/LoveCytopia/assets/45105509/54eae72a-3dfb-4b81-a7a3-1808eef30ed3)
 
-#### Inside an IDE
+### Inside an IDE
 
 *   Visual Studio Code
     *   [https://marketplace.visualstudio.com/items?itemName=pixelbyte-studios.pixelbyte-love2d](https://marketplace.visualstudio.com/items?itemName=pixelbyte-studios.pixelbyte-love2d)
@@ -39,7 +39,7 @@ Love, Cytopia can be packaged for any platform that is supported by LOVE2D. Simp
 
 Technically, all you need to work on Love, Cytopia is a text editor and your trusty file manager. However, non-cavemen usually use apps to make their lives easier. It's recommended that you download at least one option from each list, but feel free to experiment!
 
-#### Coding
+### Coding
 
 The best tools for coding support lots of plug-ins and customization. Visual Studio Code (not to be confused with Visual Studio) offers tons of customization and add-ons, including many related to Lua and LOVE2D. Zerobrane Studio was made specifically for Lua, so definitely check it out if you like the language. Notepad++ is relatively lightweight, which is great if you want to do light coding or write JSON files.
 
@@ -50,7 +50,7 @@ The best tools for coding support lots of plug-ins and customization. Visual Stu
 *   [Zerobrane Studio](https://studio.zerobrane.com/)
 *   [Notepad++](https://notepad-plus-plus.org/)
 
-#### Graphics
+### Graphics
 
 Although using almost any image editor to make pixel art is possible, dedicated pixel art apps usually offer a better experience. Pixel art editors are focused purely on pixel-art, which “trims the fat” that more general image editors would have. Regardless of what app you use, make sure it supports transparency (aka opacity). Without it, you will be unable to make clear backgrounds and shadows for tiles. For this reason, you can't use apps like MS Paint for making art for Love, Cytopia.
 
