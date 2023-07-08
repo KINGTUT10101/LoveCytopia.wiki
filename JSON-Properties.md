@@ -39,6 +39,8 @@ Frame objects are used to define the graphics for tiles. If no frame objects are
 | offsetY | The number of vertical pixels to offset the image by in rendering. | No | Int | 0 |
 | w | The width of the image. | No | Int | image width |
 | h | The height of the image. | No | Int | image height |
+| beginW | Offsets the calculation of the image's width. For example, a value of 10 means that the first 10 pixels on the x-axis will be ignored when the game slices the image into individual tiles. | No | Int | 0 |
+| beginH | Offsets the calculation of the image's height. For example, a value of 10 means that the first 10 pixels on the y-axis will be ignored when the game slices the image into individual tiles. | No | Int | 0 |
 
 ### Menu Object
 
