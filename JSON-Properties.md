@@ -16,8 +16,8 @@ Tiles include everything that can be built onto the map, like buildings, terrain
 | h | The height of the tile. | Yes | Int |   |
 | rotation | The number of rotation frames. Possible values include 0, 2, and 4. | No | Int | 0 |
 | cost | The price of building the tile. | No | Int | 0 |
-| frames | An array of frame objects (see below). | No | Array | Blank array |
-| slopeFrames | An array of image objects that are used when the tile is built onto slopes. Only works for terrain and liquid tiles. | No | Array | Blank array |
+| images | An array of image objects (see below). | No | Array | Blank array |
+| slopeImages | An array of image objects that are used when the tile is built onto slopes. Only works for terrain and liquid tiles. | No | Array | Blank array |
 | foundation | If true, the building will create foundations underneath itself if it is built on a slope. | No | Bool | True |
 | validTerrain | An object containing a list of terrain tile IDs and/or tile types, which dictates what terrain this tile can be built on (see below). | No | Object | Object containing “type\_land": true |
 | tags | An array containing a list of tags that describe the tile. These tags will be used within the in-game searchbar. | No | Array | Blank array |
@@ -28,9 +28,15 @@ Tiles include everything that can be built onto the map, like buildings, terrain
 | menu | An object that will define how the tile appears in menus (see below). | No | Object | (See below) |
 | load | If false, the game will not load this tile. | No | Bool | True |
 
-### Frame Objects
+### Image Objects
 
-Frame objects are used to define the graphics for tiles. If no frame objects are defined, the tile will be invisible. The game allows you to chain together multiple images for a single tile, which makes it easy to reuse images without duplicating them. If needed, the frame objects also allow minor adjustments and offsets, which are shown below. However, you usually only need to provide a filename since the game often makes most of the other calculations automatically.
+Image objects are used to define the graphics for tiles. If no image objects are defined, the tile will be invisible. The game allows you to chain together multiple images for a single tile, which makes it easy to reuse images without duplicating them. If needed, the image objects also allow minor adjustments and offsets, which are shown below. However, you usually only need to provide a filename since the game often makes most of the other calculations automatically.
+
+When the game loads the images, it will slice them into individual “frames”, which can be used for adding building rotations or multiple variations. The size of each frame is automatically calculated based on the size of the building, the number of rotation frames, and the images' dimensions.
+
+![image](https://github.com/KINGTUT10101/LoveCytopia/assets/45105509/bdaaf07f-1042-408e-ae45-57856c9d33c6)
+
+_Example: A single image containing two frames._
 
 | Property | Description | Required | DataType | Default |
 | --- | --- | --- | --- | --- |
@@ -39,8 +45,8 @@ Frame objects are used to define the graphics for tiles. If no frame objects are
 | offsetY | The number of vertical pixels to offset the image by in rendering. | No | Int | 0 |
 | w | The width of the image. | No | Int | image width |
 | h | The height of the image. | No | Int | image height |
-| beginW | Offsets the calculation of the image's width. For example, a value of 10 means that the first 10 pixels on the x-axis will be ignored when the game slices the image into individual tiles. | No | Int | 0 |
-| beginH | Offsets the calculation of the image's height. For example, a value of 10 means that the first 10 pixels on the y-axis will be ignored when the game slices the image into individual tiles. | No | Int | 0 |
+| beginW | Offsets the starting x-position of the frame slicing. For example, a value of 10 means that the first 10 pixels on the x-axis will be ignored when the game slices the image into individual tiles. | No | Int | 0 |
+| beginH | Offsets the starting y-position of the frame slicing. For example, a value of 10 means that the first 10 pixels on the y-axis will be ignored when the game slices the image into individual tiles. | No | Int | 0 |
 
 ### Menu Object
 
@@ -49,5 +55,5 @@ The menu object will define how the tile appears in the build menu. If it is und
 | Property | Description | Required | DataType | Default |
 | --- | --- | --- | --- | --- |
 | category | The ID of the category the tile should be placed within. | Yes | String |   |
-| displayFrame | An image object that will be used as an icon for the tile instead of its regular frames. | No | Object | Blank object |
+| displayImage | An image object that will be used as an icon for the tile instead of its regular frames. | No | Object | Blank object |
 | position | The position that the tile will be inserted into within the menu. If this is not defined, the tile will be inserted at the end of the category. | No | Int | Infinity |
