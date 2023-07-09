@@ -1,6 +1,4 @@
-## Map Design
-
-### Layers
+## Layers
 
 Each tile contains multiple layers, which are used by different tile types and are described in the table below.
 
