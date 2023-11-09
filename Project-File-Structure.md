@@ -48,9 +48,8 @@ This page describes the file structure of Love, Cytopia. It should help new cont
             *   _Require can now pass parameters to files._
             *   _Files can also now return multiple values._
             *   _This is used in some of the game's own modules._
-        *   **sceneMan.lua**
+        *   [**sceneMan.lua**](https://github.com/KINGTUT10101/SceneMan)
             *   _A basic scene/state manager that's used to keep functional parts of the game separate and organized._
-            *   _The initial version of this was copied from Just Another Sand Game._
         *   [**shack.lua**](https://github.com/Ulydev/shack)
             *   _Adds screen shaking and screen rotation effects._
     *   map\_manager
